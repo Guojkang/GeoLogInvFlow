@@ -1,0 +1,14 @@
+"""
+Local config template. Copy to config.local.py and edit.
+
+Windows:
+  copy config.local.py.example config.local.py
+"""
+
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+
+DATA_PATH = ROOT / "path" / "to" / "your_well.csv"
+WELL_NAME = "YourWell"
+IS_SAMPLE_DATA = False
