@@ -107,7 +107,7 @@ Metrics: R², RMSE, MAE.
 
 The paper describing GeoLogInvFlow has been accepted for publication in the special column "Code & Data in Earth Science" of *Frontiers of Computer Science*. 
 
-**DOI:** [10.1007/s11704-026-61735-y]
+**DOI:** [10.1007/s11704-026-61735-y](https://doi.org/10.1007/s11704-026-61735-y)
 
 **Please cite as:**
 
