@@ -103,9 +103,6 @@ Metrics: R², RMSE, MAE.
 ├── utils/
 └── visualize/
 ```
-
-```markdown
-
 ## Publication
 
 The paper describing GeoLogInvFlow has been accepted for publication in the special column "Code & Data in Earth Science" of *Frontiers of Computer Science*.
@@ -116,6 +113,9 @@ Wenjing Yin, Jiankang Guo, Hengxiao Li. GeoLogInvFlow: A Workflow for Continuous
 
 **DOI:** https://doi.org/10.1007/s11704-026-61735-y
 ```
+```markdown
+
+
 
 
 
