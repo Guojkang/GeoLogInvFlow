@@ -109,9 +109,8 @@ The paper describing GeoLogInvFlow has been accepted for publication in the spec
 
 **Please cite as:**
 
-Wenjing Yin, Jiankang Guo, Hengxiao Li. GeoLogInvFlow: A Workflow for Continuous Data-Driven Inversion of Subsurface Properties from Geophysical Well Logs. *Frontiers of Computer Science*, 2026.
+Wenjing Yin, Jiankang Guo, Hengxiao Li. GeoLogInvFlow: A Workflow for Continuous Data-Driven Inversion of Subsurface Properties from Geophysical Well Logs. *Frontiers of Computer Science*, 2026, DOI: 10.1007/s11704-026-61735-y
 
-**DOI:** https://doi.org/10.1007/s11704-026-61735-y
 
 
 
