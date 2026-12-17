@@ -104,12 +104,18 @@ Metrics: R², RMSE, MAE.
 └── visualize/
 ```
 
+```markdown
+
 ## Publication
-Paper describing this work has been received in Frontiers of Computer Science（FCS） special column “Code & Data in Earth Science”.
 
-Cited as: Wenjing Yin, Jiankang Guo, Hengxiao Li. GeoLogInvFlow: A Workflow for Continuous Data-Driven Inversion
+The paper describing GeoLogInvFlow has been accepted for publication in the special column "Code & Data in Earth Science" of *Frontiers of Computer Science*.
 
-of Subsurface Properties from GeophysicalWell Logs. Front. Comput. Sci., 2026, DOI: 10.1007/s11704-026-61735-y
+**Please cite as:**
+
+Wenjing Yin, Jiankang Guo, Hengxiao Li. GeoLogInvFlow: A Workflow for Continuous Data-Driven Inversion of Subsurface Properties from Geophysical Well Logs. *Frontiers of Computer Science*, 2026.
+
+**DOI:** https://doi.org/10.1007/s11704-026-61735-y
+```
 
 
 
